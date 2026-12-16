@@ -69,18 +69,18 @@ packages:
     dependency: "direct dev"
     description:
       name: build_runner
-      sha256: "6feadd32d90a68253c1f7b4fcff76adb4b41ad32a53f8bad835dc65f01ac9dc5"
+      sha256: a581a6d03ec933e3b62006be78a7ccdd3bc26403c2d2c8130a7ee3ee94a8e2c0
       url: "https://pub.dev"
     source: hosted
-    version: "2.16.2"
+    version: "2.16.2+1"
   build_test:
     dependency: "direct dev"
     description:
       name: build_test
-      sha256: a7e266bde08abce14c6ff0bac7ea57cb98bc169c262adef6efc7a4aec1cfa788
+      sha256: "845c6e3dfaede15615e946ced3b288e708a1067e0da41f5a5e4e7cfd15a32655"
       url: "https://pub.dev"
     source: hosted
-    version: "3.5.21"
+    version: "3.5.21+1"
   built_collection:
     dependency: transitive
     description:
